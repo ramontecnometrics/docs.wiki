@@ -5,7 +5,7 @@
 ##### Resumo
 
 
-Documentação da integração com o SenseTrack para monitorar grandezas em tempo real. A gestão dos cadastros deve ser feita diretamente pelo site https://app.sensetrack.com.br e a movimentação dos equipamentos pode ser monitorada pelas API's descritas nesse documento.
+Documentação da integração com o SenseTrack para monitorar grandezas em tempo real. A gestão dos cadastros deve ser feita diretamente pelo site https://app.sensetrack.com.br e a alteração das grandezas pode ser monitorada pela API descritas nesse documento.
 
 #### Estrutura da API
 
