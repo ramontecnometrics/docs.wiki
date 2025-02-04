@@ -7,7 +7,7 @@
 
 Documentação da integração com o Medtrack para monitorar a localização em tempo real de equipamentos. A gestão dos cadastros deve ser feita diretamente pelo site https://app.mtrack.com.br e a movimentação dos equipamentos pode ser monitorada pelas API's descritas nesse documento.
 
-#### Estrutura da Api
+#### Estrutura da API
 
 Requisições:
 
@@ -67,7 +67,7 @@ Lista 20 objetos da consulta a partir posição 21.
 
 ``orderBy``
 
-O parâmetro ``orderBy`` pode ser utilizado para ordenação dos resultados. Cada objeto tem sua prórpia lista de propriedades que podem ser utilizadas para ordenação. 
+O parâmetro ``orderBy`` pode ser utilizado para ordenação dos resultados. Cada objeto tem sua própria lista de propriedades que podem ser utilizadas para ordenação. 
 
 Exemplos:
 
