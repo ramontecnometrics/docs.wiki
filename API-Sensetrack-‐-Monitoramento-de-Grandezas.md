@@ -2,7 +2,7 @@
 
 ### Sensetrack - Monitoramento de Grandezas
 
-##### Resumo
+#### Resumo
 
 
 Documentação da integração com o SenseTrack para monitorar grandezas em tempo real. A gestão dos cadastros deve ser feita diretamente pelo site https://app.sensetrack.com.br e a alteração das grandezas pode ser monitorada pela API descrita nesse documento.
