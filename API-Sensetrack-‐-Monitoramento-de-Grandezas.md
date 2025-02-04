@@ -9,7 +9,7 @@ Documentação da integração com o SenseTrack para monitorar grandezas em temp
 
 #### Estrutura da API
 
-#### Requisições:
+#### Requisições
 
 As consultas são realizadas utilizando o padrão Query String. Os parâmetros possíveis são:
 
@@ -87,7 +87,7 @@ Para ordenar de forma descendente basta adicionar a palavra ``desc`` após o nom
 ?orderby=nome desc
 ```
 
-#### Respotas:
+#### Respostas
 
 Todas as respostas da API são retornadas no formato a seguir:
 
