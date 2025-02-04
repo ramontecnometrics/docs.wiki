@@ -2,14 +2,14 @@
 
 ### Medtrack - Localização em tempo real
 
-##### Resumo
+#### Resumo
 
 
 Documentação da integração com o Medtrack para monitorar a localização em tempo real de equipamentos. A gestão dos cadastros deve ser feita diretamente pelo site https://app.mtrack.com.br e a movimentação dos equipamentos pode ser monitorada pela API descrita nesse documento.
 
 #### Estrutura da API
 
-Requisições:
+##### Requisições
 
 As consultas são realizadas utilizando o padrão Query String. Os parâmetros possíveis são:
 
@@ -87,7 +87,7 @@ Para ordenar de forma descendente basta adicionar a palavra ``desc`` após o nom
 ?orderby=nome desc
 ```
 
-Respotas:
+##### Respotas
 
 Todas as respostas da API são retornadas no formato a seguir:
 
@@ -154,7 +154,7 @@ Resposta de uma consulta que retornou 60 objetos com ``pageSize=20`` e ``skip=20
 }
 ```
 
-### Endpoints
+#### Endpoints
 
 > ``/predio``
 
