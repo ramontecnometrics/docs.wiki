@@ -1,1 +1,1 @@
-[Editar Wiki no GitHub](https://github.com/ramontecnometrics/docs/wiki/Home/_edit)
+[Autenticação](https://github.com/ramontecnometrics/docs/wiki/Autentica%C3%A7%C3%A3o)
