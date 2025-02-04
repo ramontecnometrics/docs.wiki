@@ -87,7 +87,7 @@ Para ordenar de forma descendente basta adicionar a palavra ``desc`` após o nom
 ?orderby=nome desc
 ```
 
-##### Respotas
+##### Respostas
 
 Todas as respostas da API são retornadas no formato a seguir:
 
