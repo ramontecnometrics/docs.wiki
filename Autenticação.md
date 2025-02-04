@@ -1,4 +1,4 @@
-# Tecnometrics
+# Tecnométrics
 
 #### Autenticação
 
