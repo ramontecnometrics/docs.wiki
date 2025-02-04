@@ -154,7 +154,7 @@ Resposta de uma consulta que retornou 60 objetos com ``pageSize=20`` e ``skip=20
 }
 ```
 
-### Endpoints
+#### Endpoints
 
 > ``/predio``
 
