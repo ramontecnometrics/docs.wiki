@@ -14,6 +14,7 @@ Para montar o JWT deve ser utilizado o algoritmo de assinatura PS256 com uma cha
 Para exemplo considere:
 
 CNPJ da empresa: "75.334.941/0001-60"
+
 Login do usuário: "INTEGRADOR"
 
 Exemplo de chave privada no formato JWK:
@@ -35,7 +36,10 @@ Exemplo de chave privada no formato JWK:
 }
 ```
 
-Chave pública no formato JWK  (deve ser adicionada ao cadastro do usuário):
+A chave pública pode ser adicionada no sistema no formato JWK, X.509 PEM ou ainda 
+Chave pública no formato PEM. A deve ser adicionada ao cadastro do usuário.
+
+Exemplo de chave pública JWK:
 
 ```
 {
@@ -91,7 +95,7 @@ eyJraWQiOiJxaEdSWTl6X0V1Ql9nYS1zeTV2ZE9OQ3RGS0QxaFlyblowQUVxRndnXzI0IiwiYWxnIjoi
 Exemplo de requisição usando ``curl``:
 
 ```
-curl https://api.mtrack.com.br/local?id=123 -H "Authorization: JWT eyJraWQiOiJPbFF4WDlDTDJTVG5CSTJVS3hzd1EwM2dvelFNZWRDQ2pid0xDTUxmN2hrIiwiYWxnIjoiUFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJJTlRFR1JBRE9SIiwiaWF0IjoxNTE2MjM5MDAwLCJuYmYiOjE1MTYyMzkwMDAsImV4cCI6MTUxNjIzOTMwMH0.HXMZMIBPjjRHB7xaZoL0XRXqEsYYMKJh1mpajRKTpv6j9qb73ANja9zeyXu5Yy2q2sFqXZRiHZ9gXUu8BhLORlvY9bcnD-H_PHnv0Vx4ZwKTKpR9eN9SOAqxwwVPxkVQVRyjWUwdZ29s5ES6BH973qgl0rcoOnvCPiUvmK2wnyfXCasqlKzPO-lqp7VZjvNz3_-V6DyrdYQiQl3e6nOWBixiT0B86UpuChg6-b2lY09EBkDSgrmhRBdaQz-3dyrTAxhW9hb1ZuL4IkemrmktiFcBL77mSScBwqGx-QoFp9qQhvlw8WAA3dSOaHa5nDNGjc8XWuFh9hqJOy1HJXknEA"
+curl https://api.mtrack.com.br/local?id=1 -k -H "Authorization: eyJraWQiOiJxaEdSWTl6X0V1Ql9nYS1zeTV2ZE9OQ3RGS0QxaFlyblowQUVxRndnXzI0IiwiYWxnIjoiUFMyNTYiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiI3NS4zMzQuOTQxLzAwMDEtNjAiLCJzdWIiOiJhbmEiLCJpYXQiOjE3MzkwNDM4OTksIm5iZiI6MTczOTA0Mzg5OSwiZXhwIjoxNzM5MjIxNTU4fQ.dhc-59SslISvL99nl5T1ovC6dnsUQKyfOxvbNEMIG6daLb0AMTHnG2UTrI4tSeOfs49G5_Rdw_JciRNYrjdb22XEcwoN3vVkisNNuW5ZWOjj0jm5G9zbxQ2EEvVh32Frgi-3rvpFru-eiXNZMNL9yTM5F8x4O4n5hU2I6Z7TjSu6d_CgFwzdALIO2f25PhCSBGHZ0xZYHav5YgeHfcy79xPkHM0_Vaicab9x9gmK6zoaRPO8u-diLEdu_L9asgsuFT17wjMdCbeO2f0sN43xgmGRFfgDBUr_77Jq-g7E4viRvEJXo4E5sOR3Oepr3je7zEMivQ1sfifsGafG8rgESw"
 ```
 
 Ferramentas utilizadas para esse exemplo e que podem ser úteis na implementação do consumo da API: https://mkjwk.org e https://jwt.io
