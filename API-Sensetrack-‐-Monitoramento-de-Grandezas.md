@@ -156,6 +156,12 @@ Resposta de uma consulta que retornou 60 objetos com ``pageSize=20`` e ``skip=20
 
 #### Endpoints
 
+O endereço da API é ``https://api.mtrack.com.br``. Exemplo de requisição com curl:
+
+```
+
+```
+
 > ``/predio``
 
 Utilizado para consultar os prédios cadastrados.
@@ -240,14 +246,16 @@ Query String:
 | Parâmetro | Opções |
 | ----- | ----- |
 | orderBy | id, data, predio, local, monitorado |
-| query | id, grandeza (id da grandeza), dataInicial (yyyy-MM-dd hh:mm), dataFinal (yyyy-MM-dd hh:mm), monitorado (id do monitorado), numeroDeSerie, patrimonio |
+| query | id, grandeza (id da grandeza), dataInicial (yyyy-MM-dd HH:mm:ss), dataFinal (yyyy-MM-dd HH:mm:ss), monitorado (id do monitorado), numeroDeSerie, patrimonio |
 
 Estrutura do objeto:
 
 | Nome | Tipo | Obrigatório |
 | ----- | ----- | ----- | 
 | id | long | Sim |
-| grandeza | Grandeza | Sim |
+| monitorado | string | Sim |
+| numeroDeSerie | string | Não |
+| patrimonio | string | Não |
 | valor | float | Sim | 
 | data | date | Sim |
 
