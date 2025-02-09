@@ -199,27 +199,6 @@ Estrutura do objeto:
 | cor | string(50) | Não |
 | predio | PredioSimples | Não |
 
-
->``/area``
-
-Utilizado para consultar as áreas cadastradas. As áreas são vinculados aos locais.
-
-Query String:
-
-| Parâmetro | Opções |
-| ----- | ----- |
-| orderBy | id, nome |
-| query | id, searchable (nome), local (id do local) |
-
-Estrutura do objeto:
-
-| Nome | Tipo | Obrigatório |
-| ----- | ----- | ----- | 
-| id | long | Sim |
-| nome | string(100) | Sim |
-| local | LocalSimples | Sim |
-
-
 >``/monitorado``
 
 Utilizado para consultar os monitorados cadastrados.
@@ -254,13 +233,14 @@ Utilizado para consultar as alterações de grandeza ocorridas no sistema. Sempr
 A orientação é que esse endpoint seja consultado em curtos intervalos de tempo, a cada 30 segundos por exemplo, filtrando pela data inicial de no máximo 60 segundos atrás. Esse endpoint também pode ser utilizado para verificar o histórico de alteração de determinado monitorado, nesse caso aumentando o intervalo entre a data inicial e final, ou ainda removendo esses filtros e deixando somente o filtro por monitorado.
 Para não onerar o sistema, se não for informado o monitorado, o intervalo máximo entre data inicial e final é de 5 minutos.
 Se a nada final não for informada, será considerada a data corrente.
+O uso da paginação também tem um controle especial nesse método. O parâmetro `pageSize` deve ser de no máximo 500 registros, se não for informado será considerado padrão de 500 registros por página.
 
 Query String:
 
 | Parâmetro | Opções |
 | ----- | ----- |
 | orderBy | id, data, predio, local, monitorado |
-| query | id, dataInicial (yyyy-MM-dd hh:mm), dataFinal (yyyy-MM-dd hh:mm), predio (id do prédio), local (id do local), local (id do monitorado) |
+| query | id, grandeza (id da grandeza), dataInicial (yyyy-MM-dd hh:mm), dataFinal (yyyy-MM-dd hh:mm), monitorado (id do monitorado), numeroDeSerie, patrimonio |
 
 Estrutura do objeto:
 
@@ -271,7 +251,7 @@ Estrutura do objeto:
 | valor | float | Sim | 
 | data | date | Sim |
 
-#### Tipos
+#### Domínio
 
 PredioSimples
 
