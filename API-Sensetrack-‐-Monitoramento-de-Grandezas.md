@@ -159,7 +159,7 @@ Resposta de uma consulta que retornou 60 objetos com ``pageSize=20`` e ``skip=20
 O endereço da API é ``https://api.mtrack.com.br``. Exemplo de requisição com curl:
 
 ```
-
+curl https://api.mtrack.com.br/local?id=1 -k -H "Authorization: eyJraW..."
 ```
 
 > ``/predio``
