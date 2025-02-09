@@ -1,4 +1,4 @@
-# Tecnométrics
+# Tecnometrics
 
 #### Autenticação
 
@@ -13,6 +13,7 @@ Para montar o JWT deve ser utilizado o algoritmo de assinatura PS256 com uma cha
 
 Para exemplo considere:
 
+CNPJ da empresa: "75.334.941/0001-60"
 Login do usuário: "INTEGRADOR"
 
 Exemplo de chave privada no formato JWK:
